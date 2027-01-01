@@ -24,8 +24,7 @@ vellum add rmpp-refresh
 ## Uninstall
 
 - **Just this add-on:** untick it in rmpp setup and press **Remove unticked installed**, or `vellum del rmpp-refresh`.
-- **What stays:** nothing (it has no settings). Delete it by hand to start fresh, or use step 3 of
-  [uninstall.md](https://github.com/lorancecall/rmpp-packages/blob/main/docs/uninstall.md).
+- **What stays:** nothing (it has no settings).
 - **Everything rmpp, and before a factory reset:** [uninstall.md](https://github.com/lorancecall/rmpp-packages/blob/main/docs/uninstall.md).
 
 ## Next to other mods
